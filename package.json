@@ -1,0 +1,22 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build"
+    },
+    "devDependencies": {
+        "@inertiajs/vue3": "^1.0.0",
+        "@tailwindcss/postcss": "^4.1.18",
+        "@vitejs/plugin-vue": "^5.0.0",
+        "autoprefixer": "^10.4.22",
+        "axios": "^1.6.0",
+        "laravel-vite-plugin": "^1.0.0",
+        "tailwindcss": "^4.1.18",
+        "vite": "^5.0.0",
+        "vue": "^3.4.0"
+    },
+    "dependencies": {
+        "@vueuse/core": "^10.0.0"
+    }
+}
